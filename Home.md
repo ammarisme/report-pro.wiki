@@ -1,0 +1,1 @@
+A lightweight report generator plugin based on restful architecture and mvc.
